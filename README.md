@@ -1,3 +1,3 @@
-- Hi, I’m @Snctnm
+- Hi, I’m @Aisen
 - I’m interested in Go
 - I’m currently learning Go
