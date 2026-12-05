@@ -2,12 +2,7 @@
   <img src="./secrets/type/typing.svg" width="100%" alt="Cou cou, I'm Aisen">
 </div>
 
-<img
-  align="right"
-  src="./secrets/gifs/uuu.gif"
-  width="220"
-  alt="Animated pixel art"
->
+<img align="right" src="./secrets/gifs/uuu.gif" width="220" alt="Lain">
 
 <p>
   <samp>
@@ -22,11 +17,7 @@
 <br clear="right">
 
 <p align="center">
-  <a href="https://discord.com/users/373493659879866379">
-    <img src="./secrets/icons/ds.svg" width="32" height="32" alt="Discord">
-  </a>
+  <a href="https://discord.com/users/373493659879866379"><img src="./secrets/icons/ds.svg" width="32" height="32" alt="Discord"></a>
   &nbsp;&nbsp;
-  <a href="https://t.me/Snctmlv">
-    <img src="./secrets/icons/tg.svg" width="32" height="32" alt="Telegram">
-  </a>
+  <a href="https://t.me/Snctmlv"><img src="./secrets/icons/tg.svg" width="32" height="32" alt="Telegram"></a>
 </p>
