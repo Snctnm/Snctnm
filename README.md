@@ -19,5 +19,5 @@
 <p align="center">
   <a href="https://discord.com/users/373493659879866379"><img src="./secrets/icons/ds.svg" width="32" height="32" alt="Discord"></a>
   &nbsp;&nbsp;
-  <a href="https://t.me/Snctmlv"><img src="./secrets/icons/tg.svg" width="28" height="28" alt="Telegram"></a>
+  <a href="https://t.me/Snctmlv"><img src="./secrets/icons/tg.svg" width="32" height="32" alt="Telegram"></a>
 </p>
