@@ -7,10 +7,10 @@
 <p>
   <samp>
     <b>Current tech stack</b><br><br>
-    <b>HDL:</b> Verilog<br>
     <b>Languages:</b> Go · C · C++ · JavaScript<br>
     <b>Databases:</b> PostgreSQL · MS SQL Server<br>
-    <b>Tools:</b> MATLAB · Docker · Git
+    <b>Tools:</b> MATLAB · Docker · Git<br>
+    <b>HDL:</b> Verilog
   </samp>
 </p>
 
